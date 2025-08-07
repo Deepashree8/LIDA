@@ -1,0 +1,5 @@
+Roll_No,Name,Date,Attendance_Summary,Present_Count,Absent_Count,Mathematics,Physics,Chemistry,Biology,English,Total_Present_Days,Total_Absent_Days,Attendance_Percentage
+101,Alice,2025-01-23,Partial,2,3,Absent,Absent,Absent,Present,Present,16,2,88.89
+101,Alice,2025-01-24,Full,5,0,Present,Present,Present,Present,Present,16,2,88.89
+102,Bob,2025-01-23,Partial,4,1,Present,Present,Absent,Present,Present,15,3,83.33
+102,Bob,2025-01-24,Full,5,0,Present,Present,Present,Present,Present,15,3,83.33

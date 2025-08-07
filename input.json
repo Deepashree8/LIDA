@@ -1,0 +1,82 @@
+[
+  {
+    "_id": "679a4bdae1c94995889771a1",
+    "rollno": "101",
+    "name": "Alice",
+    "attendance_data": {
+      "2025-01-23": {
+        "attendance_summary": "Partial",
+        "attendance_count": {
+          "present": 2,
+          "absent": 3
+        },
+        "attendance": {
+          "Mathematics": "Absent",
+          "Physics": "Absent",
+          "Chemistry": "Absent",
+          "Biology": "Present",
+          "English": "Present"
+        }
+      },
+      "2025-01-24": {
+        "attendance_summary": "Full",
+        "attendance_count": {
+          "present": 5,
+          "absent": 0
+        },
+        "attendance": {
+          "Mathematics": "Present",
+          "Physics": "Present",
+          "Chemistry": "Present",
+          "Biology": "Present",
+          "English": "Present"
+        }
+      }
+    },
+    "overall_attendance": {
+      "present_days": 16,
+      "absent_days": 2,
+      "attendance_percentage": 88.89
+    }
+  },
+  {
+    "_id": "679a4bdae1c94995889771a2",
+    "rollno": "102",
+    "name": "Bob",
+    "attendance_data": {
+      "2025-01-23": {
+        "attendance_summary": "Partial",
+        "attendance_count": {
+          "present": 4,
+          "absent": 1
+        },
+        "attendance": {
+          "Mathematics": "Present",
+          "Physics": "Present",
+          "Chemistry": "Absent",
+          "Biology": "Present",
+          "English": "Present"
+        }
+      },
+      "2025-01-24": {
+        "attendance_summary": "Full",
+        "attendance_count": {
+          "present": 5,
+          "absent": 0
+        },
+        "attendance": {
+          "Mathematics": "Present",
+          "Physics": "Present",
+          "Chemistry": "Present",
+          "Biology": "Present",
+          "English": "Present"
+        }
+      }
+    },
+    "overall_attendance": {
+      "present_days": 15,
+      "absent_days": 3,
+      "attendance_percentage": 83.33
+    }
+  }
+]
